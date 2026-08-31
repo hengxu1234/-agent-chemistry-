@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 敏感配置（含 api_key）
+config.json
+
+# 需要下载/生成的海量数据
+data/
+.cache/
+outputs/
+llm_extraction.json
+
+# 生成物
+*.pdf
+*.xlsx
+*.docx
